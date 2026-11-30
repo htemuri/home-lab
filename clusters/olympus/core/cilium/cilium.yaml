@@ -33,7 +33,7 @@ spec:
         - CHOWN
         - KILL
         - NET_ADMIN
-#        - NET_RAW
+        - NET_RAW
         - IPC_LOCK
         - SYS_ADMIN
         - SYS_RESOURCE
