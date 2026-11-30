@@ -5,3 +5,4 @@ resources:
   - ./storage/truenas-csi
   - ./storage/pvc
   - ./core/cilium
+  - ./core/cert-manager

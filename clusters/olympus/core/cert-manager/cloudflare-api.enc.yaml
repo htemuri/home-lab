@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Secret
+metadata:
+    name: cloudflare-api-token-secret
+    namespace: kube-system
+type: Opaque
+stringData:
+    api-token: ENC[AES256_GCM,data:5QyN7FYjJLz6dWTTGjiRvQa4f01jxwM3aIwD7/FLuWpAr6m+GkPehB+f9LXY0Rnmu7YEA44=,iv:5Xlo6vIETMO+8V1TogKuwY7WrJRkJE2VTL0dY3KD8fg=,tag:N5LSJ3+AnXTGbhpIzY3nTg==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA3dXNNOEZucFNSenZRdVZh
+            TjZYNXZKNjRuT0Z0Nk1rby9zKzNVVnpVNlZnClRwZ24yYWYweCtLVnhBdzhZR1I0
+            Y3paUytvWE1lU0p3NzM2ZWVJRUdVZVkKLS0tIHd2Y29zVWFwaXlwODlVQjBYZTdV
+            U3RDOTNCZm9PeVgwTDAvSFlhY0o4K3cKdGl8loqhblHJZIO+ZLrMgWCQRiop9vRS
+            iV+gKhj8XWfzSqjscOuI84PG2n01PDuw4ohvU5/w4NhaN6CWuCBSkA==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1wex9pwshnum725my4y05qdpqqa0jsk5a47ajn5n997dkfeufxpks99uh0t
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-11-30T03:31:12Z"
+    mac: ENC[AES256_GCM,data:BRDN5kKAn0LjPSOHrjZ+/0H0BWi+8NbXfgk7oOmrjuCIuIh1ScGGHeMDCzFNr7KJi3DKzWC3c5fIP2tLNwIYxMvndVAjYXA0Sq9pkhyP9F1F63ghMh1dgnQ6dDm3rM6CdrSf9a/Lec/3FRqftON0d3zTWMyWw59Wr5Zt+j580yE=,iv:DlzBc9kHhB056VBtjfYHUr9HiqBrVYY4wIMPZ2D9mi4=,tag:B5554QyGtJj3ht71nvnteQ==,type:str]
+    version: 3.13.3
