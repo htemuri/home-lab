@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
   - ./storage/truenas-csi
   - ./storage/pvc
+  - ./core/cilium
