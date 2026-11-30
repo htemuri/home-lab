@@ -5,7 +5,7 @@ metadata:
   namespace: kube-system
 spec:
   interval: 10m
-  path: ./cluster/olympus/core/cert-manager/issuer
+  path: ./clusters/olympus/core/cert-manager/issuer
   prune: true
   dependsOn:
     - name: cert-manager

@@ -5,7 +5,7 @@ metadata:
   namespace: kube-system
 spec:
   interval: 10m
-  path: ./cluster/olympus/core/cert-manager/controller
+  path: ./clusters/olympus/core/cert-manager/controller
   prune: true
   sourceRef:
     kind: GitRepository
